@@ -519,7 +519,7 @@ button {
   }
 
   .menu-toggle {
-    display: inline-flex;
+    display: inline-grid;
   }
 
   .site-header {
